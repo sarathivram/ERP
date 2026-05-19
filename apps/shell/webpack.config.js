@@ -8,7 +8,11 @@ module.exports = {
 
     devServer: {
         port: 3000,
-        open: true
+        open: true,
+
+        headers: {
+            "Access-Control-Allow-Origin": "*"
+        }
     },
 
     module: {
@@ -31,6 +35,10 @@ module.exports = {
 
     output: {
         publicPath: 'auto'
+    },
+
+    optimization: {
+        runtimeChunk: false
     },
 
     resolve: {

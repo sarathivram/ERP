@@ -10,9 +10,17 @@ module.exports = {
         publicPath: 'auto'
     },
 
+    optimization: {
+        runtimeChunk: false
+    },
+
     devServer: {
         port: 3001,
-        open: true
+        open: true,
+
+        headers: {
+            "Access-Control-Allow-Origin": "*"
+        }
     },
 
     module: {
